@@ -1,43 +1,43 @@
 {
   "windows": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "files": [
       {
-        "url": "DocOps Setup 1.5.0.exe",
-        "sha512": "TFkt8TtilPtQQZsKfoarqidz/KgIVD+6e4sBt5rQ9nr4hlnHmrTOTiYwI3QhUaQ93PoRlfsOgwpVtPwhQ9Gl3w==",
-        "size": 157711611
+        "url": "DocOps Setup 1.6.0.exe",
+        "sha512": "3UqF2DNCZfhmIYcpZLVrSRYm8ZcvXlRSLKLIiVk4Q27sgq8fwy5js42AjRj86tgjb2IaBE4SiTzFDUx4GXs9nw==",
+        "size": 157718351
       }
     ],
-    "path": "DocOps Setup 1.5.0.exe",
-    "sha512": "TFkt8TtilPtQQZsKfoarqidz/KgIVD+6e4sBt5rQ9nr4hlnHmrTOTiYwI3QhUaQ93PoRlfsOgwpVtPwhQ9Gl3w==",
-    "releaseDate": "2026-11-30T00:13:18.196Z"
+    "path": "DocOps Setup 1.6.0.exe",
+    "sha512": "3UqF2DNCZfhmIYcpZLVrSRYm8ZcvXlRSLKLIiVk4Q27sgq8fwy5js42AjRj86tgjb2IaBE4SiTzFDUx4GXs9nw==",
+    "releaseDate": "2026-12-06T11:56:31.671Z"
   },
   "mac": {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "files": [
       {
-        "url": "DocOps-1.5.0-mac.zip",
-        "sha512": "EEwXHXCiOXQBBip12I9x3OXzaVBQRXEc6R+VnAgDJSe3vr3B56AUVmihkLEoCSrdS907DIEgVAsY+VrhBoISTA==",
-        "size": 200752763
+        "url": "DocOps-1.6.0-mac.zip",
+        "sha512": "QZXW0mfYSua1ZbwH72GUkEr0APSRLyhBrQwv7WZJR7SP2clCkYPacSzerBd2Q9QiayRL8MoASxxi6QFlaPLCWA==",
+        "size": 200760094
       },
       {
-        "url": "DocOps-1.5.0-arm64-mac.zip",
-        "sha512": "qMakXvU6eKD+Ww0bZDqzc7KOJw5OSXO4MB8ErV+ZtelZBfVbpsL/Oy4wjNrK/PUKT0eH06tNWqdrJoqJXF++GQ==",
-        "size": 195810033
+        "url": "DocOps-1.6.0-arm64-mac.zip",
+        "sha512": "NTUx0IOsOdpJgUPOH9gH2EE48Zl24KzAs1OBzl1mlMIxV1WGU7cqE0bNLRF04uxrmqD7melwGTlpAWumFsbH8Q==",
+        "size": 195817365
       },
       {
-        "url": "DocOps-1.5.0.dmg",
-        "sha512": "rqvKe3ycoBJAUuZFKLbNgV3yqGUE10yfgMgy0O80hGr5H1+q6sTt1BRA/2WSJlgT7zMYgAz9rOmf3BXBLnJ/qA==",
-        "size": 200671934
+        "url": "DocOps-1.6.0.dmg",
+        "sha512": "0nqLSRs6j0l4NecjtaWcHGF+mUEQ6VnwEvNROR4ibRM2aWN2rdaSo5PH48h+ULtmfnVvnTHAp54ErV7ctd2aVw==",
+        "size": 200687364
       },
       {
-        "url": "DocOps-1.5.0-arm64.dmg",
-        "sha512": "RCBoevzuD7H9zCR94ZUHsOZrQHlLNWMGMuhazSmm9LAuQYAU8LRmkbDlHocVckqZID4blanio2VC2rHLVue6/w==",
-        "size": 195790105
+        "url": "DocOps-1.6.0-arm64.dmg",
+        "sha512": "fhUsKaWNY4THWHwPHrH/vLij/ZMKbRv+tw+suC51OXzQjLccP1UARrEvm6QEFb93m1bdy8keDBdXuk00bqCXUA==",
+        "size": 195770235
       }
     ],
-    "path": "DocOps-1.5.0-mac.zip",
-    "sha512": "EEwXHXCiOXQBBip12I9x3OXzaVBQRXEc6R+VnAgDJSe3vr3B56AUVmihkLEoCSrdS907DIEgVAsY+VrhBoISTA==",
-    "releaseDate": "2026-11-30T00:13:18.196Z"
+    "path": "DocOps-1.6.0-mac.zip",
+    "sha512": "QZXW0mfYSua1ZbwH72GUkEr0APSRLyhBrQwv7WZJR7SP2clCkYPacSzerBd2Q9QiayRL8MoASxxi6QFlaPLCWA==",
+    "releaseDate": "2026-12-06T11:56:31.671Z"
   }
 }
